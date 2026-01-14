@@ -4,6 +4,13 @@ I'm an undergraduate Computer Science student at **FAST NUCES, Lahore**, current
 
 I’m still learning, but I’m genuinely curious about computers and how things work beneath the surface. From setting up and tweaking my Arch Linux environment to building small games and exploring low-level concepts, I enjoy understanding systems rather than just using them.
 
+### Currently Learning
+- Linux  (daily use, configuration, and system understanding) 
+- Computer networking concepts
+- Operating systems internals 
+- Artificial intelligence and data-oriented thinking 
+
+
 ### Interests
 - Game development  
 - Cybersecurity  
@@ -17,7 +24,7 @@ Most of my projects here are either:
 - University coursework, or  
 - Small personal experiments to understand concepts better  
 
-Still very much a work in progress.
+Still very much a work in progress, with an emphasis on learning fundamentals correctly.
 
 
 <!--
